@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CocktailFinder 🍸</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="display-2 text-center p-5">CocktailFinder 🍸</h1>
+
+    <input class="form-control mb-2" type="text" id="search" placeholder="Rechercher par nom ou ingrédients...">
+
+    <div class="darkmode-toggle position-fixed top-0 end-0 m-3" style="cursor: pointer;">
+      <i id="darkModeIcon" class="fas fa-beer"></i>
+    </div>
+
+    <div class="my-3">
+      <button class="btn btn-secondary" onclick="filtrerParType('tous')">Tous</button>
+      <button class="btn btn-primary" onclick="filtrerParType('Fruité')">Fruité</button>
+      <button class="btn btn-warning" onclick="filtrerParType('Sans alcool')">Sans alcool</button>
+      <button class="btn btn-danger" onclick="filtrerParType('Fort')">Fort</button>
+      <button class="btn btn-success" onclick="chance()">Je suis chanceux 🍸</button>
+    </div>
+
+    <div class="row" id="Cocktails"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
